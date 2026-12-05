@@ -54,7 +54,7 @@ public class PrezentarePascalFullscreen extends CanvasPascalBase {
 
     public static void main(String[] args) throws Exception {
         PrezentarePascalFullscreen ui = new PrezentarePascalFullscreen();
-        DateHarta date = ParserSvg.incarcaDinFisier("D:/users/mihai/romania/romania41.svg");
+        DateHarta date = ParserSvg.incarcaDinFisier("romania/romania41.svg");
 
         VizualizatorHarta vizualizator = new VizualizatorHarta() {
             @Override

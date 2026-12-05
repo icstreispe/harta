@@ -46,7 +46,7 @@ public class PrezentarePascalFereastra extends CanvasPascalBase {
     }
 
     public static void main(String[] args) throws Exception {
-        DateHarta date = ParserSvg.incarcaDinFisier("D:/users/mihai/romania/romania15.svg");
+        DateHarta date = ParserSvg.incarcaDinFisier("romania/romania15.svg");
         PrezentarePascalFereastra ui = new PrezentarePascalFereastra( date.getLatime() + 80, date.getInaltime() + 100, "MOD GRAFIC FEREASTRA ");
 
         GeneratorRegiuniCore core = new GeneratorRegiuniCore(date);

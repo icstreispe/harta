@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 520" width="740" height="520" style="font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <!-- Conturul exterior al României -->
+  <path id="contur-romania"
+        fill="#e2e8f0"
+        stroke="#0f172a"
+        stroke-width="2"
+        stroke-linejoin="round"
+        d="M 490,24 L 496,27 L 502,27 L 507,32 L 511,31 L 514,38 L 517,39 L 519,45 L 523,49 L 526,56 L 530,61 L 529,67 L 534,72 L 533,77 L 539,83 L 541,89 L 545,93 L 546,98 L 550,101 L 555,103 L 553,108 L 558,115 L 559,120 L 566,125 L 570,132 L 573,138 L 578,144 L 584,148 L 589,151 L 592,158 L 593,164 L 596,170 L 599,176 L 601,182 L 603,189 L 601,196 L 602,203 L 603,209 L 600,215 L 598,221 L 598,227 L 593,233 L 593,240 L 595,246 L 592,251 L 594,257 L 595,264 L 595,271 L 597,278 L 598,284 L 598,291 L 592,295 L 590,300 L 595,305 L 598,311 L 602,315 L 605,317 L 606,323 L 611,326 L 618,329 L 626,332 L 633,334 L 640,334 L 642,329 L 645,326 L 650,328 L 653,331 L 655,326 L 661,323 L 668,319 L 674,315 L 682,314 L 690,315 L 697,317 L 702,322 L 705,328 L 705,334 L 701,336 L 704,341 L 704,348 L 702,356 L 701,363 L 700,371 L 697,374 L 689,375 L 681,376 L 673,377 L 667,378 L 667,373 L 660,373 L 660,367 L 664,363 L 663,358 L 656,356 L 650,358 L 647,364 L 646,371 L 651,374 L 656,373 L 658,378 L 652,381 L 646,383 L 640,384 L 637,388 L 643,390 L 645,394 L 640,398 L 638,403 L 643,404 L 648,402 L 645,408 L 641,412 L 637,417 L 633,422 L 629,426 L 629,432 L 632,438 L 630,443 L 632,450 L 631,458 L 629,466 L 627,474 L 626,481 L 621,481 L 614,480 L 606,479 L 598,477 L 591,475 L 585,472 L 583,466 L 582,459 L 577,456 L 572,458 L 566,460 L 563,456 L 560,452 L 553,452 L 546,453 L 539,452 L 535,448 L 531,443 L 525,442 L 519,439 L 513,438 L 506,440 L 499,443 L 492,445 L 484,447 L 476,448 L 468,449 L 461,451 L 454,454 L 448,456 L 445,462 L 439,467 L 434,472 L 429,477 L 424,482 L 418,483 L 412,485 L 406,488 L 400,489 L 394,487 L 389,484 L 382,482 L 374,481 L 367,480 L 359,480 L 351,480 L 347,477 L 341,476 L 335,475 L 330,478 L 325,479 L 319,479 L 312,478 L 304,477 L 297,475 L 290,474 L 284,471 L 277,471 L 270,469 L 263,467 L 256,466 L 249,467 L 241,469 L 234,471 L 227,471 L 221,470 L 220,464 L 221,458 L 225,454 L 231,453 L 232,447 L 230,441 L 223,440 L 217,436 L 212,431 L 208,426 L 208,421 L 202,420 L 198,415 L 195,409 L 193,404 L 198,402 L 199,397 L 205,399 L 210,402 L 214,398 L 210,393 L 204,391 L 198,389 L 194,385 L 188,382 L 183,384 L 179,390 L 176,396 L 173,402 L 169,405 L 164,401 L 162,395 L 157,390 L 151,386 L 145,385 L 139,388 L 134,386 L 130,381 L 129,375 L 122,375 L 116,374 L 113,368 L 117,366 L 124,366 L 126,361 L 121,358 L 115,357 L 112,352 L 118,348 L 120,342 L 124,337 L 124,331 L 117,331 L 110,329 L 103,327 L 99,322 L 94,321 L 88,317 L 82,311 L 76,305 L 71,301 L 74,295 L 71,289 L 70,283 L 71,276 L 73,270 L 68,274 L 64,271 L 60,264 L 58,259 L 51,256 L45,252 L40,247 L36,240 L34,235 L41,233 L48,233 L52,230 L58,234 L64,233 L69,228 L70,221 L77,221 L84,224 L89,220 L94,217 L99,212 L99,205 L105,204 L108,200 L105,194 L109,187 L112,182 L118,180 L122,175 L124,169 L122,165 L126,159 L130,154 L130,147 L135,142 L134,137 L140,132 L144,127 L146,120 L149,113 L152,107 L158,104 L159,97 L158,91 L163,86 L169,82 L173,78 L174,71 L179,66 L185,64 L189,61 L194,63 L199,61 L205,58 L207,53 L213,52 L214,47 L220,44 L224,40 L231,40 L235,36 L239,31 L245,32 L250,37 L255,41 L261,42 L265,44 L268,39 L274,40 L281,41 L288,43 L291,48 L297,46 L303,45 L309,48 L315,51 L321,50 L327,48 L332,45 L339,46 L346,49 L348,55 L354,59 L360,62 L362,67 L368,69 L375,68 L381,64 L385,57 L390,51 L397,50 L405,49 L413,48 L421,47 L429,46 L437,44 L444,42 L451,42 L457,38 L461,32 L465,26 L470,22 L477,21 L483,18 L488,16 Z" />
+
+  <!-- Cele 15 orașe (Top 15 după populație) -->
+  <g id="orase-top-15" font-size="11" font-weight="600" fill="#0f172a">
+    <!-- 1. București -->
+    <circle cx="450" cy="414" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="458" y="418">București</text>
+
+    <!-- 2. Cluj-Napoca -->
+    <circle cx="272" cy="172" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="279" y="176">Cluj-Napoca</text>
+
+    <!-- 3. Iași -->
+    <circle cx="566" cy="138" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="559" y="142" text-anchor="end">Iași</text>
+
+    <!-- 4. Constanța -->
+    <circle cx="634" cy="436" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="627" y="440" text-anchor="end">Constanța</text>
+
+    <!-- 5. Timișoara -->
+    <circle cx="114" cy="272" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="121" y="276">Timișoara</text>
+
+    <!-- 6. Brașov -->
+    <circle cx="408" cy="288" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="415" y="292">Brașov</text>
+
+    <!-- 7. Craiova -->
+    <circle cx="290" cy="422" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="297" y="426">Craiova</text>
+
+    <!-- 8. Galați -->
+    <circle cx="585" cy="304" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="578" y="302" text-anchor="end">Galați</text>
+
+    <!-- 9. Oradea -->
+    <circle cx="158" cy="144" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="165" y="148">Oradea</text>
+
+    <!-- 10. Ploiești -->
+    <circle cx="445" cy="364" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="452" y="368">Ploiești</text>
+
+    <!-- 11. Brăila -->
+    <!--circle cx="582" cy="328" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="575" y="332" text-anchor="end">Brăila</text-->
+	 <!-- 11. Suceava -->
+    <circle cx="484" cy="78" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="477" y="82" text-anchor="end">Suceava</text>
+
+
+    <!-- 12. Arad -->
+    <circle cx="118" cy="230" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="125" y="234">Arad</text>
+
+    <!-- 13. Pitești -->
+    <circle cx="364" cy="370" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="357" y="374" text-anchor="end">Pitești</text>
+
+    <!-- 14. Bacău -->
+    <circle cx="516" cy="204" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="523" y="208">Bacău</text>
+
+    <!-- 15. Sibiu -->
+    <circle cx="312" cy="274" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+    <text x="319" y="278">Sibiu</text>
+	
+	<!-- Târgu Mureș -->
+    <circle cx="347" cy="197" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" />
+    <text x="354" y="200">Târgu Mureș</text>
+	
+  </g>
+</svg>

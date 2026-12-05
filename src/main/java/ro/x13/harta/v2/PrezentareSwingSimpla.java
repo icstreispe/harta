@@ -16,7 +16,8 @@ public class PrezentareSwingSimpla {
     private static final PaletaCulori PALETA = PaletaCulori.creeazaPaletaModerna();
 
     public static void main(String[] args) throws Exception {
-        DateHarta date = ParserSvg.incarcaDinFisier("D:/users/mihai/romania/romania16.svg");
+        DateHarta date = ParserSvg.incarcaDinFisier("romania/romania41.svg");
+
         JLabel hartaLbl = new JLabel();
         JFrame fereastra = creeazaFereastra(hartaLbl, date);
 

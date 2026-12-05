@@ -18,7 +18,7 @@ import java.util.List;
 
 public class PrezentareSwingAvansata extends JFrame {
 
-    private String caleFisierSvg = "D:/users/mihai/romania/romania15.svg";
+    private String caleFisierSvg = "romania/romania16c.svg";
     private HartaRegiuni hartaRegiuni;
 
     private final PanouHarta hartaPanou = new PanouHarta();
